@@ -15,6 +15,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Contents
 
 - [Official & Planning](#official--planning)
+- [Independent Planning Guides](#independent-planning-guides)
 - [Transportation & Rail](#transportation--rail)
 - [Destinations & Regions](#destinations--regions)
   - [Tokyo & Kanto](#tokyo--kanto)
@@ -35,6 +36,12 @@ Essential official government entry portals, tourism boards, e-Visa systems, and
 - [Visit Japan Web (Digital Agency)](https://services.digital.go.jp/en/visit-japan-web/) - Official pre-arrival web service for streamlining immigration, customs declarations, and tax-free shopping QR codes.
 - [Japan eVISA System (Ministry of Foreign Affairs)](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) - Official platform for online short-term tourist visa applications for eligible nationalities.
 - [Japan Meteorological Agency (JMA)](https://www.jma.go.jp/jma/indexe.html) - Official national meteorological agency providing weather forecasts, typhoon tracking, and seismic activity alerts.
+
+## Independent Planning Guides
+
+Independent editorial resources for planning a visit to Japan.
+
+- [Sakura Insider — First-time Japan planning guide (French)](https://sakurainsider.com/itineraries/first-time-japan) - French-language guide to choosing trip length, destinations, transport, accommodation, and pre-departure arrangements for a first visit to Japan.
 
 ## Transportation & Rail
 
