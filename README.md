@@ -23,6 +23,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
   - [Kyushu & Western Japan](#kyushu--western-japan)
 - [Connectivity & Navigation](#connectivity--navigation)
 - [Safety & Emergency Services](#safety--emergency-services)
+- [Cultural & Shopping Tools](#cultural--shopping-tools)
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
@@ -83,6 +84,12 @@ Practical advice on disaster prevention apps, emergency hotlines, and medical as
 - [Safety Tips App (JNTO)](https://www.jnto.go.jp/safety-tips/eng/) - Official push-notification app providing early earthquake warnings, tsunami alerts, and weather advisories in English.
 - [Japan National Tourism Organization Tourist Hotline](https://www.jnto.go.jp/) - 24-hour multi-language emergency support helpline for travelers (**050-3816-2787**).
 - [Emergency Numbers (Police 110 / Ambulance & Fire 119)](https://www.japan.gov.jp/) - Direct emergency dispatch lines operational across all prefectures.
+
+## Cultural & Shopping Tools
+
+Practical browser references for reading Japanese packaging, local specialties, and date stamps while traveling.
+
+- [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) - Free interactive 85-term reference for decoding real Japanese tea tins and supermarket bottles (origin prefectures, cultivars, harvest flushes, steaming levels, blends, and Reiwa era best-by dates).
 
 ## Related Awesome Lists
 
