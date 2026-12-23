@@ -35,6 +35,7 @@ Essential official government entry portals, tourism boards, e-Visa systems, and
 - [Visit Japan Web (Digital Agency)](https://services.digital.go.jp/en/visit-japan-web/) - Official pre-arrival web service for streamlining immigration, customs declarations, and tax-free shopping QR codes.
 - [Japan eVISA System (Ministry of Foreign Affairs)](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) - Official platform for online short-term tourist visa applications for eligible nationalities.
 - [Japan Meteorological Agency (JMA)](https://www.jma.go.jp/jma/indexe.html) - Official national meteorological agency providing weather forecasts, typhoon tracking, and seismic activity alerts.
+- [Japan Trip Planner](https://zhukovskyi.space/apps/japan-trip/) - Offline iPhone and Android app that turns travel dates and cities into a dated to-do list with ticket sale reminders, a day plan, and a packing list.
 
 ## Transportation & Rail
 
