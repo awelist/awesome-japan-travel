@@ -1,41 +1,103 @@
-doc "Awesome Name" {
+doc "Awesome Japan Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Japan, covering official tourism portals, rail networks, regional itineraries, digital tools, and cultural guides.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Japan is a fascinating East Asian destination seamlessly blending ultra-modern urban innovation with ancient Shinto shrines, serene Zen gardens, and mountainous volcanic national parks. This list is intended for cultural travelers, rail-transit explorers, culinary tourists, and photography enthusiasts.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, e-Visa systems, and pre-arrival clearance platforms.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Official Japan Travel Guide (JNTO)](https://www.japan.travel/en/) - Comprehensive national tourism portal featuring destination guides, itineraries, seasonal highlights, and practical visitor info.
+    | - [Visit Japan Web (Digital Agency)](https://services.digital.go.jp/en/visit-japan-web/) - Official pre-arrival web service for streamlining immigration, customs declarations, and tax-free shopping QR codes.
+    | - [Japan eVISA System (Ministry of Foreign Affairs)](https://www.mofa.go.jp/j_info/visit/visa/visaonline.html) - Official platform for online short-term tourist visa applications for eligible nationalities.
+    | - [Japan Meteorological Agency (JMA)](https://www.jma.go.jp/jma/indexe.html) - Official national meteorological agency providing weather forecasts, typhoon tracking, and seismic activity alerts.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation & Rail" {
+    | Navigating Japan Railways (JR), Shinkansen bullet trains, domestic air routes, and IC transit cards.
+    |
+    | - [Japan Rail Pass Official Site](https://japanrailpass.net/) - Official booking and pricing portal for nationwide and regional JR rail passes.
+    | - [JR-EAST Train Reservation](https://www.jreast.co.jp/) - Online booking platform for seat reservations on Shinkansen and express trains across Eastern Japan.
+    | - [HyperDia / Jorudan Route Finder](https://world.jorudan.co.jp/) - Essential multi-modal transit planners for mapping train schedules, platforms, and fares across national networks.
+    | - [Japan Airlines (JAL)](https://www.jal.co.jp/jp/en/) - National airline carrier offering domestic explorer air passes and international gateway flights.
+    | - [All Nippon Airways (ANA)](https://www.ana.co.jp/en/jp/) - Major domestic and international carrier connecting regional airports across all major Japanese islands.
+  }
+
+  section "Destinations & Regions" {
+    section "Tokyo & Kanto" {
+      | - [Go Tokyo (Official Tokyo Travel Guide)](https://www.gotokyo.org/en/) - Official municipal tourism portal for exploring Tokyo's neighborhoods, museums, dining, and transit networks.
+      | - [Tokyo Metro Official Site](https://www.tokyometro.jp/en/) - Official subway map, route planner, and ticketing guide for navigating central Tokyo.
+      | - [JNTO Hakone & Mount Fuji Guide](https://www.japan.travel/en/destinations/kanagawa/hakone/) - Visitor portal for hot spring ryokans, lake cruises, and iconic views of Mount Fuji.
+    }
+
+    section "Kyoto, Osaka & Kansai" {
+      | - [Kyoto Travel Official Guide](https://kyoto.travel/en/) - Official municipal portal for exploring historic temples, shrines, bamboo groves, and traditional districts.
+      | - [Osaka Convention & Tourism Bureau](https://osaka-info.jp/en/) - Visitor guide for Dotonbori gastronomy, Osaka Castle, and regional Kansai attractions.
+      | - [Nara Prefecture Tourism](https://www.visitnara.jp/) - Official travel hub for Nara Park, ancient temples, and free-roaming sika deer.
+    }
+
+    section "Hokkaido & Northern Nature" {
+      | - [Official Hokkaido Tourism Portal](https://www.visit-hokkaido.jp/en/) - Comprehensive regional guide for Daisetsuzan national park, Sapporo snow festivals, and coastal nature.
+    }
+
+    section "Kyushu & Western Japan" {
+      | - [Visit Kyushu Official Tourism Site](https://www.visit-kyushu.com/) - Regional travel guide for Fukuoka's food culture, Beppu hot springs, and active volcanoes in Aso.
+      | - [Hiroshima Official Tourism Guide](https://dive-hiroshima.com/en/) - Visitor portal for the Peace Memorial Park, Miyajima Island, and Seto Inland Sea heritage.
     }
   }
 
+  section "Connectivity & Navigation" {
+    | Mapping tools, public Wi-Fi access, and digital transit integration.
+    |
+    | - [Japan Travel by NAVITIME](https://www.navitime.co.jp/pcstorage/html/english_navitime/) - Comprehensive offline-capable navigation app featuring transit routing, Wi-Fi spots, and destination guides.
+    | - [Google Maps Japan](https://map.google.com/) - Essential mapping platform optimized for real-time train platform numbers, bus schedules, and walking directions.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on disaster prevention apps, emergency hotlines, and medical assistance.
+    |
+    | - [Safety Tips App (JNTO)](https://www.jnto.go.jp/safety-tips/eng/) - Official push-notification app providing early earthquake warnings, tsunami alerts, and weather advisories in English.
+    | - [Japan National Tourism Organization Tourist Hotline](https://www.jnto.go.jp/) - 24-hour multi-language emergency support helpline for travelers (**050-3816-2787**).
+    | - [Emergency Numbers (Police 110 / Ambulance & Fire 119)](https://www.japan.gov.jp/) - Direct emergency dispatch lines operational across all prefectures.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +108,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
