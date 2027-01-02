@@ -21,6 +21,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
   - [Kyushu & Western Japan](#kyushu-western-japan)
 - [Connectivity & Navigation](#connectivity-navigation)
 - [Safety & Emergency Services](#safety-emergency-services)
+- [Trip Planning Tools](#trip-planning-tools)
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
@@ -81,6 +82,10 @@ Practical advice on disaster prevention apps, emergency hotlines, and medical as
 - [Safety Tips App (JNTO)](https://www.jnto.go.jp/safety-tips/eng/) — Official push-notification app providing early earthquake warnings, tsunami alerts, and weather advisories in English.
 - [Japan National Tourism Organization Tourist Hotline](https://www.jnto.go.jp/) — 24-hour multi-language emergency support helpline for travelers (**050-3816-2787**).
 - [Emergency Numbers (Police 110 / Ambulance & Fire 119)](https://www.japan.gov.jp/) — Direct emergency dispatch lines operational across all prefectures.
+
+## Trip Planning Tools
+
+- [TripShelf](https://tripshelf.pages.dev/?lang=en) – Browser-based trip planner with itinerary scheduling, transportation options, estimated trip costs, transit-pass comparisons, and calendar and PDF exports.
 
 ## Related Awesome Lists
 

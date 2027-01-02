@@ -66,6 +66,10 @@ toc = auto
     | - [Emergency Numbers (Police 110 / Ambulance & Fire 119)](https://www.japan.gov.jp/) — Direct emergency dispatch lines operational across all prefectures.
   }
 
+  section "Trip Planning Tools" {
+    | - [TripShelf](https://tripshelf.pages.dev/?lang=en) – Browser-based trip planner with itinerary scheduling, transportation options, estimated trip costs, transit-pass comparisons, and calendar and PDF exports.
+  }
+
   section "Related Awesome Lists" {
     | - [awesome-travel](https://github.com/awelist/awesome-travel)
     | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
